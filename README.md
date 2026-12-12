@@ -1,6 +1,7 @@
 # Django Online Course App
 
 An online learning platform built with Django and SQL — final project for **Django Application Development with SQL and Databases**, course 9 of the IBM Full Stack Software Developer Professional Certificate (Coursera, through Re:Coded).
+**▶ Live demo:** https://mohamedalagamy200.github.io/django-online-course-app/
 
 ## Features
 - Course catalog with lessons, questions, and choices stored in a SQL database
